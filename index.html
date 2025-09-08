@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Випадкове зображення</title>
+</head>
+<body>
+<img id="randomImage" alt="Випадкове зображення">
+<script>
+    const randomNumber = Math.floor(Math.random() * 9) + 1;
+    const imagePath = `img/${randomNumber}.jpg`;
+    document.getElementById("randomImage").src = imagePath;
+</script>
+</body>
+</html>
